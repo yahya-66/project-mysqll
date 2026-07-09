@@ -1,0 +1,20 @@
+===== LAPORAN PEMINJAMAN =====
+
+ID : 4
+Nama : Yahya
+Judul : Makanya, Mikir!
+Pinjam : 2026-06-24
+Kembali : 2026-07-01
+----------------------
+ID : 5
+Nama : Nizar
+Judul : MySQL Dasar
+Pinjam : 2026-06-24
+Kembali : 2026-07-01
+----------------------
+ID : 6
+Nama : Hadoush
+Judul : Belajar Linux
+Pinjam : 2026-06-25
+Kembali : 2026-07-01
+----------------------
